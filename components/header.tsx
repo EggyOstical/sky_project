@@ -17,7 +17,7 @@ export default function Header() {
       <header className=" z-10 hidden lg:fixed lg:flex w-full h-30 pb-3 pr-10 justify-end items-center text-white">
         {/* <Image width={70} height={82} src="/assets/images/sky-logo.png" alt="logo"/> */}
         <nav className="flex items-center space-x-6">
-          <ul className=" flex flex-wrap justify-center items-center text-[15px] font-semibold font-[Lato]">
+          <ul className=" flex flex-wrap justify-center items-center text-[15px] font-semibold font-saira">
           {contentNav.map((item,index)=>(
             <li key={item.name} className="h-6.25 px-6">
               <a href={item.href}>{item.name}</a>
