@@ -31,9 +31,9 @@ export default function RootLayout({
       lang="en"
       className={`${lato.variable} ${saira.variable} h-full antialiased`}
     >
-      <body className="w-full px-0 py-0 min-h-full flex flex-col">
+      <body className="w-full px-0 py-0 min-h-full flex flex-col bg-[#050024]">
         <Header />
-        <div className="flex-1 bg-[#050024] ">
+        <div className="flex-1 ">
           {children}
         </div>
       </body>

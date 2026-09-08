@@ -1,5 +1,3 @@
-'use client'
-import { useState } from "react";
 import { Button } from "./ui/button";
 
 export default function Header() {
@@ -9,13 +7,11 @@ export default function Header() {
     { name: "Projects", href: "#" },
     { name: "Blog", href: "#" },
     { name: "Contact", href: "#" },
-  ];
-  const [isCollapse, setCollapse] = useState(false);
+  ]
 
   return (
     <div>
-      <header className=" z-10 hidden lg:fixed lg:flex w-full h-30 pb-3 pr-10 justify-end items-center text-white">
-        {/* <Image width={70} height={82} src="/assets/images/sky-logo.png" alt="logo"/> */}
+      <header className="z-10 hidden xl:flex xl:fixed w-full h-30 pb-3 pr-10 justify-end items-center text-white">
         <nav className="flex items-center space-x-6">
           <ul className=" flex flex-wrap justify-center items-center text-[15px] font-semibold font-saira">
           {contentNav.map((item,index)=>(
@@ -36,8 +32,8 @@ export default function Header() {
       </header>
       <div id="collapse" className="flex fixed lg:hidden">
         <Button className="w-30 h-10 font-semibold text-[15px] rounded-4xl" variant="custom_store" size="sm">
-                STORE
-            </Button>
+          Demo
+        </Button>
       </div>
     </div>
   )
